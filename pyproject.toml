@@ -1,0 +1,13 @@
+[project]
+name = "rag-demo"
+version = "0.1.0"
+description = "RAG问答demo"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "chromadb",                # 向量数据库
+    "sentence-transformers",   # 文本转向量
+    "dashscope",               # 通义千问API官方SDK
+    "onnxruntime>=1.14,<1.17", # 指定版本，解决兼容问题
+    "numpy>=1.24,<2",          # 指定版本，解决兼容问题
+]
